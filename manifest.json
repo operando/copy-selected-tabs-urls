@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Selected Tab URLs",
+  "description": "選択中のタブのURLをまとめてクリップボードにコピー",
+  "version": "1.0.0",
+  "minimum_chrome_version": "123",
+  "permissions": ["contextMenus", "tabs", "offscreen", "clipboardWrite"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "選択中のタブのURLをコピー" }
+}
